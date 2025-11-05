@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "753876534059",
+    "project_id": "books-6e6db",
+    "storage_bucket": "books-6e6db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:753876534059:android:4dd27d7980f91e5c51bb6e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIwlVwLU6hZDcMIEoQkbOPKAy6rViLbrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
